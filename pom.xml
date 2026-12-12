@@ -38,7 +38,7 @@
 
         <karibu-testing.version>2.8.0</karibu-testing.version>
         <playwright.version>1.65.2</playwright.version>
-        <mopo.version>0.0.7</mopo.version>
+        <mopo.version>0.0.8</mopo.version>
 
         <testcontainers.version>2.0.4</testcontainers.version>
         <flyway-maven-plugin.version>13.13.0</flyway-maven-plugin.version>
